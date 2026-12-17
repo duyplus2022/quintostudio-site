@@ -1,0 +1,13 @@
+{
+  "name": "Quinto Studio",
+  "version": "1.0 (2026-12-17)",
+  "colors": [
+    { "name": "Ink",   "hex": "#0E0E16", "rgb": [14, 14, 22],    "role": "primary dark" },
+    { "name": "Paper", "hex": "#F6F4EE", "rgb": [246, 244, 238], "role": "primary light" },
+    { "name": "Iris",  "hex": "#6C5CFF", "rgb": [108, 92, 255],  "role": "brand" },
+    { "name": "Coral", "hex": "#FF6B4A", "rgb": [255, 107, 74],  "role": "accent" },
+    { "name": "Slate", "hex": "#8B90A5", "rgb": [139, 144, 165], "role": "secondary text" }
+  ],
+  "gradient": { "angle": 135, "stops": ["#6C5CFF", "#FF6B4A"] },
+  "fonts": { "display": "Space Grotesk (OFL-1.1)", "body": "system-ui stack" }
+}
