@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Privacy Policy — Quinto Studio YouTube Publisher</title>
+<title>Privacy Policy — Quinto Studio Publisher Tools</title>
 <style>
   body { font-family: -apple-system, "Segoe UI", Roboto, Arial, sans-serif; margin: 2rem auto; max-width: 760px; padding: 0 1rem; line-height: 1.6; color: #1a1a1a; }
   h1 { font-size: 1.6rem; } h2 { font-size: 1.15rem; margin-top: 1.8rem; }
@@ -11,13 +11,14 @@
 </style>
 </head>
 <body>
-<h1>Privacy Policy — Quinto Studio YouTube Publisher</h1>
-<p><strong>Effective date:</strong> December 17, 2026</p>
+<h1>Privacy Policy — Quinto Studio Publisher Tools</h1>
+<p><strong>Effective date:</strong> December 18, 2026</p>
+<p>This policy covers Quinto Studio's private, single-owner publishing tools: <strong>Quinto Studio YouTube Publisher</strong> (YouTube Data API v3) and the Quinto Studio Meta app (Meta Graph API). Both tools are operated by Quinto Studio solely to publish content to channels and Pages owned by the application owner. They are not offered to the public and have no other users.</p>
 
-<h2>What this application does</h2>
-<p>Quinto Studio YouTube Publisher is a private, single-owner tool operated by Quinto Studio. It uses the <strong>YouTube Data API v3</strong> (YouTube API Services) solely to upload videos, custom thumbnails, and caption files to YouTube channels owned by the application owner, and to schedule those uploads for publication.</p>
+<h2>1. YouTube — what the application does</h2>
+<p>Quinto Studio YouTube Publisher uses the <strong>YouTube Data API v3</strong> (YouTube API Services) solely to upload videos, custom thumbnails, and caption files to YouTube channels owned by the application owner, and to schedule those uploads for publication.</p>
 
-<h2>Data we access</h2>
+<h2>2. YouTube — data we access</h2>
 <p>With the channel owner's explicit authorization through Google OAuth 2.0, the application accesses only the owner's own YouTube account data required to perform uploads, namely:</p>
 <ul>
   <li>The authorized channel's ID and title, to verify uploads go to the correct channel before any upload begins;</li>
@@ -25,21 +26,53 @@
 </ul>
 <p>The application does not access, collect, store, or share any data belonging to third-party users, viewers, or subscribers. It does not read comments, analytics, or any other channel's data.</p>
 
-<h2>How data is used and stored</h2>
-<p>Data accessed through YouTube API Services is used only to carry out the owner's own upload requests. OAuth tokens are stored locally on the owner's own computer and are never transmitted to any third party. No data is sold, rented, or shared. No advertising, tracking, or profiling is performed.</p>
+<h2>3. Meta (Facebook) — what the application does</h2>
+<p>The Quinto Studio Meta app uses the <strong>Meta Graph API</strong> solely to publish and schedule posts, videos, and Reels on Facebook Pages owned by the application owner, and to verify that those publications appear correctly. The app requests only the following Page permissions, granted by the Page owner:</p>
+<ul>
+  <li><strong>pages_show_list</strong> — to list the Pages the owner administers so the correct Page is selected before publishing;</li>
+  <li><strong>pages_read_engagement</strong> — to read back the owner's own Page content and publication status for verification;</li>
+  <li><strong>pages_manage_posts</strong> — to create, schedule, and publish posts on the owner's own Pages.</li>
+</ul>
 
-<h2>Your control over access</h2>
-<p>The channel owner can revoke the application's access at any time from the Google Account permissions page: <a href="https://myaccount.google.com/permissions">https://myaccount.google.com/permissions</a>. Revoking access immediately stops all API activity by this application.</p>
+<h2>4. Meta (Facebook) — data we access</h2>
+<p>With the Page owner's explicit authorization, the application accesses only data about the owner's own Pages that is required to publish, namely:</p>
+<ul>
+  <li>Page IDs and Page names of Pages the owner administers;</li>
+  <li>Page access tokens issued for those Pages;</li>
+  <li>IDs, timestamps, and publication status of posts the owner publishes through the application.</li>
+</ul>
+<p>The application does not access, collect, store, or share personal data of Facebook users, Page followers, or any third party. It does not read private messages, friend lists, or user profiles, and it performs no advertising, tracking, or profiling.</p>
 
-<h2>Third-party terms and policies</h2>
+<h2>5. How data is used and stored</h2>
+<p>Data accessed through YouTube API Services and the Meta Graph API is used only to carry out the owner's own publishing requests. OAuth tokens and Page access tokens are stored locally on the owner's own computer and are never transmitted to any third party. No data is sold, rented, or shared. No advertising, tracking, or profiling is performed.</p>
+
+<h2>6. Your control over access</h2>
+<p>The owner can revoke access at any time:</p>
+<ul>
+  <li>YouTube/Google: from the Google Account permissions page, <a href="https://myaccount.google.com/permissions">https://myaccount.google.com/permissions</a>;</li>
+  <li>Meta/Facebook: from Facebook <em>Settings &amp; privacy → Settings → Business integrations</em> (or <em>Apps and Websites</em>), by removing the Quinto Studio app.</li>
+</ul>
+<p>Revoking access immediately stops all API activity by these applications.</p>
+
+<h2 id="data-deletion">7. How to request deletion of your data</h2>
+<p>These tools hold no data about anyone other than the application owner: no third-party user data is collected or stored. The only stored items are the owner's own OAuth/Page access tokens and local publishing logs (post IDs and timestamps) on the owner's computer.</p>
+<p>To request deletion of any data held by these applications:</p>
+<ol>
+  <li>Remove the application's access using the revocation steps in section 6 above; and</li>
+  <li>Email <a href="mailto:duyplus@gmail.com">duyplus@gmail.com</a> with the subject line "Data deletion request — Quinto Studio Publisher Tools", stating the account or Page concerned.</li>
+</ol>
+<p>On receipt of a request, all stored tokens and local logs relating to that account or Page are deleted from the owner's computer within 30 days, and a confirmation reply is sent to the requesting email address. Because no third-party data is stored, there is no other data to delete.</p>
+
+<h2>8. Third-party terms and policies</h2>
 <p>Use of YouTube API Services is subject to the following:</p>
 <ul>
   <li><a href="https://developers.google.com/youtube/terms/api-services-terms-of-service">YouTube API Services Terms of Service</a></li>
   <li><a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a></li>
   <li><a href="https://policies.google.com/privacy">Google Privacy Policy</a></li>
 </ul>
+<p>Use of the Meta Graph API is subject to the <a href="https://developers.facebook.com/terms/">Meta Platform Terms</a> and the <a href="https://www.facebook.com/privacy/policy/">Meta Privacy Policy</a>.</p>
 
-<h2>Contact</h2>
+<h2>9. Contact</h2>
 <p>Questions about this policy: <a href="mailto:duyplus@gmail.com">duyplus@gmail.com</a></p>
 
 <footer>Quinto Studio — quintostudio.eu.cc</footer>
